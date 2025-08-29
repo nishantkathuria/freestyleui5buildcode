@@ -1,0 +1,44 @@
+<mvc:View controllerName="ui5project.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <Table id="productTable" 
+               items="{
+                   path: '/Products'
+               }">
+            <headerToolbar>
+                <Toolbar id="_IDGenToolbar">
+                    <Title id="_IDGenTitle" text="Products" />
+                </Toolbar>
+            </headerToolbar>
+            <columns>
+                <Column id="_IDGenColumn1">
+                    <Text id="_IDGenText" text="Product ID" />
+                </Column>
+                <Column id="_IDGenColumn2">
+                    <Text id="_IDGenText1" text="Product Name" />
+                </Column>
+                <Column id="_IDGenColumn3">
+                    <Text id="_IDGenText2" text="Quantity Per Unit" />
+                </Column>
+                <Column id="_IDGenColumn4">
+                    <Text id="_IDGenText3" text="Unit Price" />
+                </Column>
+                <Column id="_IDGenColumn5">
+                    <Text id="_IDGenText8" text="Order" />
+                </Column>
+            </columns>
+            <items>
+                <ColumnListItem id="_IDGenColumnListItem">
+                    <cells>
+                        <Text id="_IDGenText4" text="{ProductID}" />
+                        <Text id="_IDGenText5" text="{ProductName}" />
+                        <Text id="_IDGenText6" text="{QuantityPerUnit}" />
+                        <Text id="_IDGenText7" text="{path: 'UnitPrice', formatter: '.formatter.formatCurrency'}" />
+                        <Button id="_IDGenButton" text="Order" press=".onOrderPress" />
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </Page>
+</mvc:View>
